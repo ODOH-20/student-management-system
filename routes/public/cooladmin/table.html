@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <meta name="generator" content="CoolAdmin 3.5.1"/>
+    <meta name="description" content="Responsive data tables with horizontal scroll affordances and striped/hover variants."/>
+    <title> Admin Dashboard</title>
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="Data tables | CoolAdmin Bootstrap 5 Admin Dashboard"/>
+    <meta property="og:description" content="Responsive data tables with horizontal scroll affordances and striped/hover variants."/>
+    <meta property="og:image" content="screenshots/cooladmin-bootstrap-dashboard-2.png"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Data tables | CoolAdmin Bootstrap 5 Admin Dashboard"/>
+    <meta name="twitter:description" content="Responsive data tables with horizontal scroll affordances and striped/hover variants."/>
+    <meta name="theme-color" content="#4272d7"/>
+    <link href="css/font-face.css" rel="stylesheet" media="all"/>
+    <link rel="preconnect" href="https://rsms.me/"/>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css"/>
+    <link href="vendor/fontawesome-7.3.1/css/all.min.css" rel="stylesheet" media="all"/>
+    <link href="vendor/bootstrap-5.3.9.min.css" rel="stylesheet" media="all"/>
+    <link href="vendor/css-hamburgers/hamburgers.min.css" rel="stylesheet" media="all"/>
+    <link href="css/theme.css" rel="stylesheet" media="all"/>
+    <link href="css/app.css" rel="stylesheet" media="all"/>
+     <style>
+    #studentsTable td, table th {
+  text-align: left !important;
+  vertical-align: middle;
+}
+
+  body.app .form-header { display: flex !important; }
+  </style>
+  </head>
+
+ 
+
+  <body class="app"><a class="visually-hidden-focusable skip-link" href="#main-content">Skip to main content</a>
+    <div class="page-wrapper">
+      <header class="header-mobile d-block d-lg-none">
+        <div class="header-mobile__bar">
+          <div class="container-fluid">
+            <div class="header-mobile-inner"><a class="logo" href="index.html"><img src="images/logoo.jpg" alt="CoolAdmin"></a>
+              <button class="hamburger hamburger--slider" type="button" aria-label="Toggle navigation"><span class="hamburger-box"><span class="hamburger-inner"></span>Admin</span></button>
+            </div>
+          </div>
+        </div>
+        <nav class="navbar-mobile">
+          <div class="container-fluid">
+            <ul class="navbar-mobile__list list-unstyled">
+              <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-solid fa-tachometer-alt"></i>Dashboard</a>
+                <ul class="navbar-mobile-sub__list list-unstyled js-sub-list">
+                  <!-- <li><a href="index.html">Dashboard</a></li> -->
+                  
+                </ul>
+              </li>
+              <!-- <li><a href="chart.html"><i class="fa-solid fa-chart-bar"></i>Charts</a></li> -->
+              <!-- <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-solid fa-table"></i>View-Students/User</a> -->
+                <!-- <ul class="navbar-mobile-sub__list list-unstyled js-sub-list">
+                  <li><a href="table.html">View-Students</a></li>
+                  <li><a href="data-table.html">View-Users</a></li>
+                </ul> -->
+              </li>
+              <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-regular fa-square-check"></i>Forms</a>
+                <!-- <ul class="navbar-mobile-sub__list list-unstyled js-sub-list">
+                  <li><a href="form.html">Forms</a></li>
+                  <li><a href="wizard.html">Setup wizard</a></li>
+                </ul> -->
+              </li>
+              <!-- <li><a href="calendar.html"><i class="fa-solid fa-calendar-alt"></i>Calendar</a></li>
+              <li><a href="map.html"><i class="fa-solid fa-map-marker-alt"></i>Maps</a></li>
+              <li><a href="inbox.html"><i class="fa-solid fa-inbox"></i>Inbox</a></li>
+              <li><a href="kanban.html"><i class="fa-solid fa-columns"></i>Kanban</a></li>
+              <li><a href="notifications.html"><i class="fa-regular fa-bell"></i>Notifications</a></li>
+              <li><a href="docs.html"><i class="fa-regular fa-file-lines"></i>Documentation</a></li>
+              <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-solid fa-user-gear"></i>Account</a>
+                <ul class="navbar-mobile-sub__list list-unstyled js-sub-list">
+                  <li><a href="profile.html">Profile &amp; settings</a></li>
+                  <li><a href="pricing.html">Pricing</a></li> -->
+                 
+                </ul>
+              </li>
+              <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-solid fa-copy"></i>Pages</a>
+                <!-- <ul class="navbar-mobile-sub__list list-unstyled js-sub-list">
+                  <li><a href="login.html">Login</a></li>
+                  <li><a href="register.html">Register</a></li>
+                  <li><a href="forget-pass.html">Forgot password</a></li>
+                  <li><a href="404.html">404 not found</a></li>
+                  <li><a href="500.html">500 server error</a></li>
+                  <li><a href="maintenance.html">Maintenance</a></li>
+                </ul> -->
+              </li>
+              <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-solid fa-desktop"></i>UI Elements</a>
+                <!-- <ul class="navbar-mobile-sub__list list-unstyled js-sub-list">
+                  <li><a href="button.html">Buttons</a></li>
+                  <li><a href="badge.html">Badges</a></li>
+                  <li><a href="tab.html">Tabs</a></li>
+                  <li><a href="card.html">Cards</a></li>
+                  <li><a href="alert.html">Alerts</a></li>
+                  <li><a href="progress-bar.html">Progress bars</a></li>
+                  <li><a href="modal.html">Modals</a></li>
+                  <li><a href="switch.html">Switches</a></li>
+                  <li><a href="grid.html">Grid system</a></li>
+                  <li><a href="fontawesome.html">Font Awesome</a></li>
+                  <li><a href="typo.html">Typography</a></li>
+                </ul> -->
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </header>
+      <aside class="menu-sidebar" id="main-sidebar">
+        <div class="logo"><a class="logo-link" href="index.html" aria-label="CoolAdmin home"><span class="logo-mark" aria-hidden="true">S</span><span class="logo-text">S.M.S</span></a>
+          <button class="sidebar-close js-sidebar-toggle" type="button" aria-label="Close navigation"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        </div>
+        <div class="menu-sidebar__content js-scrollbar1">
+          <nav class="navbar-sidebar">
+            <ul class="list-unstyled navbar__list">
+              <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-solid fa-tachometer-alt"></i>Dashboard</a>
+                <ul class="list-unstyled navbar__sub-list js-sub-list">
+                  <li><a href="index.html">Dashboard</a></li>
+                  
+                </ul>
+              </li>
+              <!-- <li><a href="chart.html"><i class="fa-solid fa-chart-bar"></i>Charts</a></li> -->
+              <li class="active has-sub"><a class="js-arrow open" href="#"><i class="fa-solid fa-table"></i>View-Students/Users</a>
+                <ul class="list-unstyled navbar__sub-list js-sub-list" style="display: block;">
+                  <li class="active"><a href="table.html">View-Students</a></li>
+                  <li><a href="data-table.html">View-Users</a></li>
+                </ul>
+              </li>
+              <!-- <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-regular fa-square-check"></i>Add/Edit</a>
+                <ul class="list-unstyled navbar__sub-list js-sub-list">
+                  <li><a href="form.html">Forms</a></li>
+                  <li><a href="wizard.html">Setup wizard</a></li>
+                </ul>
+              </li> -->
+              <!-- <li><a href="calendar.html"><i class="fa-solid fa-calendar-alt"></i>Calendar</a></li>
+              <li><a href="map.html"><i class="fa-solid fa-map-marker-alt"></i>Maps</a></li>
+              <li><a href="inbox.html"><i class="fa-solid fa-inbox"></i>Inbox</a></li>
+              <li><a href="kanban.html"><i class="fa-solid fa-columns"></i>Kanban</a></li>
+              <li><a href="notifications.html"><i class="fa-regular fa-bell"></i>Notifications</a></li>
+              <li><a href="docs.html"><i class="fa-regular fa-file-lines"></i>Documentation</a></li>
+              <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-solid fa-user-gear"></i>Account</a>
+                <ul class="list-unstyled navbar__sub-list js-sub-list">
+                  <li><a href="profile.html">Profile &amp; settings</a></li>
+                  <li><a href="pricing.html">Pricing</a></li> -->
+<!--                   
+                </ul>
+              </li>
+              <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-solid fa-copy"></i>Pages</a>
+                <ul class="list-unstyled navbar__sub-list js-sub-list">
+                  <li><a href="login.html">Login</a></li>
+                  <li><a href="register.html">Register</a></li>
+                  <li><a href="forget-pass.html">Forgot password</a></li>
+                  <li><a href="404.html">404 not found</a></li>
+                  <li><a href="500.html">500 server error</a></li>
+                  <li><a href="maintenance.html">Maintenance</a></li>
+                </ul>
+              </li>
+              <li class="has-sub"><a class="js-arrow" href="#"><i class="fa-solid fa-desktop"></i>UI Elements</a>
+                <ul class="list-unstyled navbar__sub-list js-sub-list">
+                  <li><a href="button.html">Buttons</a></li>
+                  <li><a href="badge.html">Badges</a></li>
+                  <li><a href="tab.html">Tabs</a></li>
+                  <li><a href="card.html">Cards</a></li>
+                  <li><a href="alert.html">Alerts</a></li>
+                  <li><a href="progress-bar.html">Progress bars</a></li>
+                  <li><a href="modal.html">Modals</a></li>
+                  <li><a href="switch.html">Switches</a></li>
+                  <li><a href="grid.html">Grid system</a></li>
+                  <li><a href="fontawesome.html">Font Awesome</a></li>
+                  <li><a href="typo.html">Typography</a></li>
+                </ul>
+              </li>
+            </ul> -->
+          </nav>
+        </div>
+      </aside>
+      <div class="page-container">
+        <header class="header-desktop">
+          <div class="section__content section__content--p30">
+            <div class="container-fluid">
+              <div class="header-wrap">
+                <button class="sidebar-toggle js-sidebar-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-sidebar"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+                <form class="form-header" role="search" onsubmit="return false"><i class="fa-solid fa-magnifying-glass form-header__icon" aria-hidden="true"></i>
+                  <input class="au-input au-input--xl" id="studentSearchInput" type="search" name="search" placeholder="Search anything…" aria-label="Search">
+                </form>
+                <div class="header-button">
+                  <div class="noti-wrap">
+                    <div class="noti__item js-item-menu" role="button" tabindex="0" aria-haspopup="true" aria-label="Messages"><i class="fa-solid fa-comment-dots"></i><span class="quantity">1</span>
+                      <div class="mess-dropdown js-dropdown">
+                        <div class="mess__title">
+                          <p>You have 2 news message</p>
+                        </div>
+                        <div class="mess__item">
+                          <div class="image img-cir img-40"><img src="images/icon/avatar-06.jpg" alt="Michelle Moreno"></div>
+                          <div class="content">
+                            <h6>Michelle Moreno</h6>
+                            <p>Have sent a photo</p><span class="time">3 min ago</span>
+                          </div>
+                        </div>
+                        <div class="mess__item">
+                          <div class="image img-cir img-40"><img src="images/icon/avatar-04.jpg" alt="Diane Myers"></div>
+                          <div class="content">
+                            <h6>Diane Myers</h6>
+                            <p>You are now connected on message</p><span class="time">Yesterday</span>
+                          </div>
+                        </div>
+                        <div class="mess__footer"><a href="#">View all messages</a></div>
+                      </div>
+                    </div>
+                    <div class="noti__item js-item-menu" role="button" tabindex="0" aria-haspopup="true" aria-label="Emails"><i class="fa-solid fa-envelope"></i><span class="quantity">1</span>
+                      <div class="email-dropdown js-dropdown">
+                        <div class="email__title">
+                          <p>You have 3 New Emails</p>
+                        </div>
+                        <div class="email__item">
+                          <div class="image img-cir img-40"><img src="images/icon/avatar-06.jpg" alt="Cynthia Harvey"></div>
+                          <div class="content">
+                            <p>Meeting about new dashboard...</p><span>Cynthia Harvey, 3 min ago</span>
+                          </div>
+                        </div>
+                        <div class="email__item">
+                          <div class="image img-cir img-40"><img src="images/icon/avatar-05.jpg" alt="Cynthia Harvey"></div>
+                          <div class="content">
+                            <p>Meeting about new dashboard...</p><span>Cynthia Harvey, Yesterday</span>
+                          </div>
+                        </div>
+                        <div class="email__item">
+                          <div class="image img-cir img-40"><img src="images/icon/avatar-04.jpg" alt="Cynthia Harvey"></div>
+                          <div class="content">
+                            <p>Meeting about new dashboard...</p><span>Cynthia Harvey, January 15, 2025</span>
+                          </div>
+                        </div>
+                        <div class="email__footer"><a href="#">See all emails</a></div>
+                      </div>
+                    </div>
+                    <div class="noti__item js-item-menu" role="button" tabindex="0" aria-haspopup="true" aria-label="Notifications"><i class="fa-solid fa-bell"></i><span class="quantity">3</span>
+                      <div class="notifi-dropdown js-dropdown">
+                        <div class="notifi__title">
+                          <p>You have 3 Notifications</p>
+                        </div>
+                        <div class="notifi__item">
+                          <div class="bg-c1 img-cir img-40"><i class="fa-solid fa-envelope-open"></i></div>
+                          <div class="content">
+                            <p>You got a email notification</p><span class="date">January 15, 2025 14:30</span>
+                          </div>
+                        </div>
+                        <div class="notifi__item">
+                          <div class="bg-c2 img-cir img-40"><i class="fa-solid fa-id-card"></i></div>
+                          <div class="content">
+                            <p>Your account has been blocked</p><span class="date">January 15, 2025 14:30</span>
+                          </div>
+                        </div>
+                        <div class="notifi__item">
+                          <div class="bg-c3 img-cir img-40"><i class="fa-solid fa-file-lines"></i></div>
+                          <div class="content">
+                            <p>You got a new file</p><span class="date">January 15, 2025 14:30</span>
+                          </div>
+                        </div>
+                        <div class="notifi__footer"><a href="#">All notifications</a></div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="account-wrap">
+                    <div class="account-item clearfix js-item-menu" role="button" tabindex="0" aria-haspopup="true" aria-label="Account menu">
+                      <div class="image"><img src="images/logoo.jpg" alt="Admin"></div>
+                      <div class="content"><a class="js-acc-btn" href="#">Admin</a></div>
+                      <div class="account-dropdown js-dropdown">
+                        <div class="info clearfix">
+                          <div class="image"><a href="#"><img src="images/logoo.jpg" alt="Admin"></a></div>
+                          <div class="content">
+                            <h5 class="name"><a href="#">Admin</a></h5><span class="email">victor@gmail.com</span>
+                          </div>
+                        </div>
+                        
+                        <div class="account-dropdown__footer"><a href="#"><i class="fa-solid fa-power-off"></i>Logout</a></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </header>
+        <main class="main-content" id="main-content">
+          <div class="section__content section__content--p30">
+            <div class="container-fluid">
+                        <!-- Page header -->
+                        <div class="page-header">
+                            <div>
+                                <h1>View Students</h1>
+                                <p class="subtitle">All registered students</p>
+                            </div>
+                            <div class="page-header__actions">
+                                  <button type="button" class="m-btn m-btn--ghost" onclick="exportStudents()">
+                                        <i class="fa-solid fa-download" aria-hidden="true"></i>
+                                    Export
+                                </button>
+                                
+                                <button type="button" class="m-btn m-btn--primary" onclick="openAddStudent()">
+                                    <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                                    Add Student
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Earnings + Top countries -->
+                        <div class="row row-tight">
+                            <div class="col-lg-12">
+                                <section class="m-card" aria-labelledby="earnings-title">
+                                    <header class="m-card__header">
+                                        <div>
+                                            <h2 class="m-card__title" id="earnings-title">Current Students</h2>
+                                            <p class="m-card__subtitle">Across all departments.</p>
+                                        </div>
+                                    </header>
+                                    <div id="table-message" class="text-center"></div>
+                                    <div class="table-responsive">
+                                        <table class="table table-borderless table-striped table-earning">
+                                            <thead>
+                                                <tr>
+                                                    <th>ID</th>
+                                                    <th>student Name</th>
+                                                    <th>course</th>
+                                                    <th class="">Department</th>
+                                                    <th class="">Fee(₦)</th>
+                                                    <th class="">Image</th>
+                                                    <th>Actions</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="studentsTable">
+                                                
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </section>
+                            </div>
+                            
+                        </div>
+
+                        <!-- User data + Top campaigns -->
+                        <div class="row row-tight" style="margin-top: 16px;">
+                            <div class="col-lg-6">
+                                <section class="m-card" aria-labelledby="users-title">
+                                    <header class="m-card__header">
+                                        <div>
+                                            <h2 class="m-card__title" id="users-title">Users</h2>
+                                            <p class="m-card__subtitle">Manage roles and permissions.</p>
+                                        </div>
+                                        <div class="user-data filters">
+                                            <div class="select-wrapper">
+                                                <!-- <select class="form-select" name="property" aria-label="Filter properties"> -->
+                                                    <!-- <option selected>All properties</option>
+                                                    <option>Products</option>
+                                                    <option>Services</option> -->
+                                                <!-- </select> -->
+                                            </div>
+                                            <div class="select-wrapper">
+                                                <!-- <select class="form-select" name="time" aria-label="Filter by time"> -->
+                                                    <!-- <option selected>All time</option>
+                                                    <option>By month</option>
+                                                    <option>By day</option> -->
+                                                <!-- </select> -->
+                                            </div>
+                                        </div>
+                                    </header>
+
+                                    <div id="user-table-message"></div>
+                                    <div class="table-responsive">
+                                      <table class="table">
+                                        <thead>
+                                          <tr>
+                                            <th style="width:24px;"><label class="au-checkbox"><input type="checkbox" aria-label="Select all"><span class="au-checkmark"></span></label></th>
+                                            <th>Name</th>
+                                            <th>Role</th>
+                                            <th>Permission</th>
+                                            <th>Actions</th>
+                                          </tr>
+                                        </thead>
+                                        <tbody id="usersTableCard">
+                                          <tr><td colspan="5" class="text-center">Loading users...</td></tr>
+                                        </tbody>
+                                      </table>
+                                    </div>
+
+                                    <!-- <div class="user-data__footer">
+                                        <button class="au-btn-load" type="button">Load more</button>
+                                    </div> -->
+                                </section>
+                            </div>
+                            <div class="col-lg-6">
+                                <section class="m-card" aria-labelledby="campaigns-title">
+                                    <header class="m-card__header">
+                                        <div>
+                                           <h2 class="m-card__title" id="campaigns-title">Top Departments</h2>
+                                              <p class="m-card__subtitle">Total fees by department.</p>
+                                        </div>
+                                        <!-- <a href="#" class="m-btn m-btn--ghost" style="height:30px; padding:0 10px; font-size:12.5px;">View all</a> -->
+                                    </header>
+                                    <ul class="rank-list" id="topDepartmentsList"></ul>
+                                       
+                                </section>
+                            </div>
+                        </div>
+
+                        
+                        <!-- Footer -->
+                        <div class="row" style="margin-top: 28px;">
+                            <div class="col-md-12">
+                                <div class="copyright">
+                                    <p>Copyright © 2026 Student Management System. All rights reserved.</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+      <div class="modal fade" id="studentModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <form id="studentForm">
+            <div class="modal-header">
+              <h5 class="modal-title" id="studentModalTitle">Add Student</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div id="student-message"></div>
+              <input type="hidden" id="studentId">
+              <div class="mb-3">
+                <label for="studentName" class="form-label">Student Name</label>
+                <input type="text" id="studentName" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label for="course" class="form-label">Course</label>
+                <input type="text" id="course" class="form-control" placeholder="Computer Science" required>
+              </div>
+              <div class="mb-3">
+                <label for="department" class="form-label">Department</label>
+                <input type="text" id="department" class="form-control" placeholder="FacultyOfScience" required>
+              </div>
+              <div class="mb-3">
+                <label for="fee" class="form-label">Fee</label>
+                <input type="number" id="fee" class="form-control" min="0" required>
+              </div>
+               <div class="mb-3">
+                    <label for="studentImage" class="form-label">Image Path</label>
+                      <input type="file" id="studentImage" class="form-control" placeholder="Student passsport">
+                <img id="studentImagePreview" src="" alt="" class="rounded mt-2 d-none" width="80" height="80" style="object-fit: cover;">
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-danger btn-sm" data-bs-dismiss="modal">Cancel</button>
+              <button type="submit" class="btn btn-primary btn-sm" id="studentSubmitBtn">Add Student</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/vanilla-utils.js"></script>
+    <script src="vendor/bootstrap-5.3.9.bundle.min.js"></script>
+    <script src="js/bootstrap5-init.js"></script>
+    <script src="js/main-vanilla.js"></script>
+    <script src="js/modern-plugins.js"></script>
+    <script src="js/view-student.js"></script>
+    <script src="js/view-user.js"></script>
+  </body>
+</html>
