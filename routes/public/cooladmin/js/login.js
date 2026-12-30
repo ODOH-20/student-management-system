@@ -17,7 +17,7 @@ loginButton.textContent="logining please wait";
 
 try{
 
-const response=await fetch('http://localhost:3000/user/Login',{
+const response=await fetch('/user/Login',{
 
   method:'POST',
     headers:{

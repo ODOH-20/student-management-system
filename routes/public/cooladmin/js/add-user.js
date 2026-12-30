@@ -5,7 +5,7 @@ document.getElementById('addUserForm').addEventListener('submit', async (e) => {
   e.preventDefault();
   const message = document.getElementById('message');
   try {
-    const response = await fetch('http://localhost:3000/user/registerUser', {
+    const response = await fetch('/user/registerUser', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

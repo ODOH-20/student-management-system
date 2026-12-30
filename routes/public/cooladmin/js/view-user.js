@@ -37,7 +37,7 @@ function showUserMessage(text, type) {
 
 async function loadUsers() {
   try {
-    const response = await fetch('http://localhost:3000/user/viewUsers', {
+    const response = await fetch('/user/viewUsers', {
       headers: { 'Authorization': `Bearer ${userAuthToken}` }
     });
     const data = await response.json();
@@ -74,7 +74,7 @@ function renderUsers(users) {
       <td>${user.Email || ''}</td>
       <td>${user.role || ''}</td>
       <td>${user.imagePath && user.imagePath.includes('.')
-               ? `<img src="http://localhost:3000/uploads/${user.imagePath}" style="width:50px;height:50px;object-fit:cover;border-radius:50%;display:block;">`
+               ? `<img src="/uploads/${user.imagePath}" style="width:50px;height:50px;object-fit:cover;border-radius:50%;display:block;">`
         : (user.imagePath || 'No image')}</td>
       <td>${user.created_at ? new Date(user.created_at).toLocaleDateString() : ''}</td>
       <td>
@@ -156,7 +156,7 @@ async function deleteUser(id) {
   if (!confirm(`Delete ${name}? This cannot be undone.`)) return;
 
   try {
-    const response = await fetch(`http://localhost:3000/user/deleteUser/${id}`, {
+    const response = await fetch(`/user/deleteUser/${id}`, {
       method: 'DELETE',
       headers: { 'Authorization': `Bearer ${userAuthToken}` }
     });
@@ -239,7 +239,7 @@ if (userModalEl) document.getElementById('userForm').addEventListener('submit', 
     }
 
     try {
-        const response = await fetch('http://localhost:3000/user/registerUser', {
+        const response = await fetch('/user/registerUser', {
             method: 'POST',
             headers: { 'Authorization': `Bearer ${userAuthToken}` },
             body: formData

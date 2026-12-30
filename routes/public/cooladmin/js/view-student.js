@@ -30,7 +30,7 @@ async function loadStudents() {
     try {
         studentsTable.innerHTML = `<tr><td colspan='7' class='text-center'>Loading Students...</td></tr>`;
 
-        const response = await fetch('http://localhost:3000/students/viewStudents', {
+        const response = await fetch('/students/viewStudents', {
             method: 'GET',
             headers: {
                 'Content-Type': 'application/json',
@@ -90,7 +90,7 @@ function renderStudents(students) {
         feeCell.textContent = '₦' + Number(student.fee || 0).toLocaleString('en-NG');
                 if (student.img) {
             const img = document.createElement('img');
-            img.src = `http://localhost:3000/uploads/${student.img}`;
+            img.src = `/uploads/${student.img}`;
             img.alt = student.studentName || '';
             img.width = 50;
             img.height = 50;
@@ -197,7 +197,7 @@ function openEditStudent(id) {
     document.getElementById('course').value = s.course || '';
     document.getElementById('department').value = s.department || '';
     document.getElementById('fee').value = s.fee || '';
-    showStudentImagePreview(s.img ? `http://localhost:3000/uploads/${s.img}` : '');
+    showStudentImagePreview(s.img ? `/uploads/${s.img}` : '');
     document.getElementById('student-message').innerHTML = '';
     document.getElementById('studentModalTitle').textContent = 'Edit Student';
     document.getElementById('studentSubmitBtn').textContent = 'Update Student';
@@ -223,13 +223,13 @@ document.getElementById('studentForm').addEventListener('submit', async function
 
         let response;
         if (id) {
-            response = await fetch(`http://localhost:3000/students/updateStudents/${id}`, {
+            response = await fetch(`/students/updateStudents/${id}`, {
                 method: 'PUT',
                 headers: { 'Authorization': `Bearer ${token}` },
                 body: formData
             });
         } else {
-            response = await fetch('http://localhost:3000/students/addStudents', {
+            response = await fetch('/students/addStudents', {
                 method: 'POST',
                 headers: { 'Authorization': `Bearer ${token}` },
                 body: formData
@@ -257,7 +257,7 @@ async function deleteStudent(id) {
     const s = studentsList.find(x => x.studentId === id);
     if (!confirm(`Delete ${s ? s.studentName : 'this student'}?`)) return;
     try {
-        const response = await fetch(`http://localhost:3000/students/deleteStudents/${id}`, {
+        const response = await fetch(`/students/deleteStudents/${id}`, {
             method: 'DELETE',
             headers: { 'Authorization': `Bearer ${token}` }
         });

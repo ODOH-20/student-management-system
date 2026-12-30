@@ -511,7 +511,7 @@ withCanvas('kpi-conversion', (ctx) => kpiSparkline(ctx, {
 withCanvas('primary-chart', async (ctx) => {
   try {
     const token = sessionStorage.getItem('token');
-    const response = await fetch('http://localhost:3000/students/viewStudents', {
+    const response = await fetch('/students/viewStudents', {
       headers: { 'Authorization': 'Bearer ' + token }
     });
     const students = await response.json();
@@ -1465,7 +1465,7 @@ if (totalStudentsEl) {
     var dashToken = sessionStorage.getItem('token');
     var dashHeaders = { 'Authorization': 'Bearer ' + dashToken };
 
-    fetch('http://localhost:3000/students/viewStudents', { headers: dashHeaders })
+    fetch('/students/viewStudents', { headers: dashHeaders })
         .then(function (r) { return r.json(); })
         .then(function (students) {
             if (!Array.isArray(students)) return;
@@ -1483,7 +1483,7 @@ if (totalStudentsEl) {
         })
         .catch(function (e) { console.error(e); });
 
-    fetch('http://localhost:3000/user/viewUsers', { headers: dashHeaders })
+    fetch('/user/viewUsers', { headers: dashHeaders })
         .then(function (r) { return r.json(); })
         .then(function (users) {
             var list = Array.isArray(users) ? users : (users.users || []);

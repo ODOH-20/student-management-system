@@ -10,12 +10,12 @@ const app = express();
 
 app.use(cors());
 
-app.use(express.static(path.join(__dirname,'public')))
+app.use(express.static(path.join(__dirname,'routes','public','cooladmin'), { index: false }))
 
 app.use('/uploads', express.static(path.join(__dirname, 'routes', 'uploads')));
 
 
-app.use(helmet());
+app.use(helmet({ contentSecurityPolicy: false }));
 
 app.use((err,req,res,next)=>{    res.json({
         message: "internal error"
@@ -39,7 +39,7 @@ app.use((req,res,next)=>{
 });
 
 app.get("/",(req,res)=>{
-    res.send("welcome to our student management system")
+    res.sendFile(path.join(__dirname,'routes','public','cooladmin','login.html'))
 })
 
 app.use("/students",studentRoutes);
@@ -62,11 +62,8 @@ app.use((err,req,res,next)=>{
     }));
 });
 
-app.listen(3000,()=>{
-    console.log("server is running on port 3000")
-});
 
-// const PORT=process.env.PORT ||3000;
-// app.listen(PORT,()=>{
-//     console.log(`server running on port${PORT}`);
-// });
+const PORT=process.env.PORT ||3000;
+app.listen(PORT,()=>{
+    console.log(`server running on port${PORT}`);
+});

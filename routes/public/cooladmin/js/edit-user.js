@@ -11,7 +11,7 @@ function showEditMessage(text, type) {
 
 async function loadUser() {
   try {
-    const response = await fetch(`http://localhost:3000/user/viewUser/${userId}`, {
+    const response = await fetch(`/user/viewUser/${userId}`, {
       headers: { 'Authorization': `Bearer ${editToken}` }
     });
     const user = await response.json();
@@ -28,7 +28,7 @@ async function loadUser() {
 document.getElementById('editUserForm').addEventListener('submit', async (e) => {
   e.preventDefault();
   try {
-    const response = await fetch(`http://localhost:3000/user/updateUser/${userId}`, {
+    const response = await fetch(`/user/updateUser/${userId}`, {
       method: 'PUT',
       headers: {
         'Content-Type': 'application/json',
