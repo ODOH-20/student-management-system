@@ -18,7 +18,9 @@ port:Number(process.env.DB_PORT)||3306,
 
 waitForConnections:true,
 
-connectionLimit:10
+connectionLimit:10,
+
+ssl:process.env.DB_SSL==='true'?{minVersion:'TLSv1.2',rejectUnauthorized:true}:undefined
 });
 
 module.exports=pool;
