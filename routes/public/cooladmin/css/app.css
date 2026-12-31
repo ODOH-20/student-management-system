@@ -8410,3 +8410,5 @@ body.app .demo-label {
 body.app .form-header {
   display: none !important;
 }
+
+.noti-wrap { display: none !important; }
