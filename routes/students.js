@@ -6,22 +6,14 @@ const db=require('../config/db');
 
 const jwt=require("jsonwebtoken");
 
+const storage=require('../config/cloudinary');
+
+
 const multer=require('multer');
 
 const path=require('path');
 
-const storage=multer.diskStorage({
-  destination:function(req,file,cb){
-    cb(null, path.join(__dirname, 'uploads'))
-  },
-  filename:function(req,file,cb){
-
-    cb(null,Date.now()+path.extname(file.originalname))
-
-  }
-})
-
-const upload=multer({storage:storage})
+const upload=multer({storage})
 
 const { authenticateToken, authorisedRole } = require("../middleware/user");
 
@@ -57,7 +49,7 @@ router.post(
 
     try {
       const { studentName, course, department, fee } = req.body;
-      const img = req.file ? req.file.filename : null;
+      const img = req.file ? req.file.path : null;
 
       if (!studentName || !course || !department || !fee) {
         return res.status(400).json({
@@ -131,7 +123,7 @@ authorisedRole ('Admin','principal'), upload.single('img'), async(req,res)=>{
         if (req.file) {
             [results]=await db.query(
                 'UPDATE studentsTable SET studentName=?,course=?,department=?,fee=?,img=? WHERE studentId=?',
-                [studentName,course,department,fee,req.file.filename,studentId]
+                [studentName,course,department,fee,req.file.path,studentId]
             );
         } else {
             [results]=await db.query(

@@ -1,16 +1,4 @@
-const multer = require('multer');
-const path = require('path');
 
-const storage = multer.diskStorage({
-    destination: function (req, file, cb) {
-        cb(null, path.join(__dirname, 'uploads'));
-    },
-    filename: function (req, file, cb) {
-        cb(null, Date.now() + path.extname(file.originalname));
-    }
-});
-
-const upload = multer({ storage: storage });
 const express=require("express");
 
 const router=express.Router();
@@ -20,6 +8,12 @@ const db=require('../config/db');
 const bcrypt=require('bcrypt');
 
 const jwt=require('jsonwebtoken');
+
+const multer = require('multer');
+
+const storage = require('../config/cloudinary');
+
+const upload = multer({ storage });
 
 const { authenticateToken, authorisedRole } = require('../middleware/user');
 
@@ -51,7 +45,7 @@ async (req, res) => {
 
     try {
         const { Full_name, Email, password, role } = req.body;
-        const imagePath = req.file ? req.file.filename : null;
+        const imagePath = req.file ? req.file.path : null;
 
         if (!Full_name || !Email || !password || !role) {
             return res.status(400).json({
